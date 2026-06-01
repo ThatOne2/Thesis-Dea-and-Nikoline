@@ -1,0 +1,18 @@
+{
+    "base_hidden_dim": 236,
+    "dim_strategy": "increasingx3",
+    "dropout": 0.13272245912975536,
+    "epochs": 301,
+    "lr": 0.024247267413872155,
+    "n_hidden_layers": 2,
+    "optimizer": "Adam",
+    "_optuna_raw_params": {
+        "base_hidden_dim": 236,
+        "dim_strategy": "increasingx3",
+        "dropout": 0.13272245912975536,
+        "epochs": 301,
+        "lr": 0.024247267413872155,
+        "n_hidden_layers": 2,
+        "optimizer": "Adam"
+    }
+}

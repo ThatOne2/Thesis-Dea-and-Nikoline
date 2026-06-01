@@ -1,0 +1,22 @@
+{
+    "alpha": 0.1885394812584219,
+    "base_hidden_dim": 162,
+    "dim_strategy": "decreasingx1_5",
+    "dropout": 0.038626445393765994,
+    "epochs": 50,
+    "lr": 0.014317085217689915,
+    "momentum": 0.7661263468014672,
+    "n_hidden_layers": 1,
+    "optimizer": "RMSprop",
+    "_optuna_raw_params": {
+        "alpha": 0.1885394812584219,
+        "base_hidden_dim": 162,
+        "dim_strategy": "decreasingx1_5",
+        "dropout": 0.038626445393765994,
+        "epochs": 50,
+        "lr": 0.014317085217689915,
+        "n_hidden_layers": 1,
+        "optimizer": "RMSprop",
+        "rmsprop_momentum": 0.7661263468014672
+    }
+}

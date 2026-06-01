@@ -1,0 +1,20 @@
+{
+    "base_hidden_dim": 235,
+    "dim_strategy": "constant",
+    "dropout": 0.01531603046398151,
+    "epochs": 200,
+    "lr": 0.00958969297874559,
+    "n_hidden_layers": 1,
+    "optimizer": "AdamW",
+    "weight_decay": 0.00022691645658696232,
+    "_optuna_raw_params": {
+        "base_hidden_dim": 235,
+        "dim_strategy": "constant",
+        "dropout": 0.01531603046398151,
+        "epochs": 200,
+        "lr": 0.00958969297874559,
+        "n_hidden_layers": 1,
+        "optimizer": "AdamW",
+        "weight_decay": 0.00022691645658696232
+    }
+}

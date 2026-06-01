@@ -1,0 +1,15 @@
+{
+    "epochs": 156,
+    "lr": 0.008257335006057544,
+    "label_reuse_r": 0,
+    "mask_rate": 0.669313290034391,
+    "optimizer": "Adam",
+    "model": {
+        "base_dim": 31,
+        "dim_strategy": "decreasingx3",
+        "dropout": 0.40153957036109994,
+        "heads": 8,
+        "n_layers": 2,
+        "out_classes": 3
+    }
+}

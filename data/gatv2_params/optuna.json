@@ -1,0 +1,73 @@
+{
+    "epoch_range": [
+        50,
+        200
+    ],
+    "weight_decay": [
+        1e-05,
+        0.1
+    ],
+    "momentum": [
+        0.0,
+        1.0
+    ],
+    "alpha": [
+        0.0,
+        1.0
+    ],
+    "optimizer": {
+        "type": "categorical",
+        "choices": [
+            "Adam",
+            "AdamW",
+            "RMSprop",
+            "SGD"
+        ]
+    },
+    "lr": {
+        "type": "float",
+        "low": 0.005,
+        "high": 0.1,
+        "log": true
+    },
+    "model": {
+        "out_classes": 3,
+        "n_layers": 2,
+        "heads": {
+            "type": "int",
+            "low": 4,
+            "high": 8
+        },
+        "base_dim": {
+            "type": "int",
+            "low": 4,
+            "high": 80
+        },
+        "dim_strategy": {
+            "type": "categorical",
+            "choices": [
+                "increasingx1_5",
+                "decreasingx1_5",
+                "increasingx2",
+                "decreasingx2",
+                "increasingx3",
+                "decreasingx3",
+                "constant"
+            ]
+        },
+        "dropout": {
+            "type": "float",
+            "low": 0.1,
+            "high": 0.7
+        }
+    },
+    "mask_rate": {
+        "type": "float",
+        "low": 0.45,
+        "high": 0.7
+    },
+    "label_reuse_r": [
+        0,
+        4
+    ]
+}

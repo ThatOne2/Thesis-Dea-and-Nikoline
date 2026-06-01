@@ -1,0 +1,62 @@
+{
+    "epoch_range": [
+        50,
+        400
+    ],
+    "optimizer": {
+        "type": "categorical",
+        "choices": [
+            "Adam",
+            "AdamW",
+            "RMSprop",
+            "SGD"
+        ]
+    },
+    "lr": {
+        "type": "float",
+        "low": 1e-4,
+        "high": 0.1,
+        "log": true
+    },
+    "weight_decay": [
+        1e-06,
+        0.1
+    ],
+    "momentum": [
+        0.0,
+        1.0
+    ],
+    "alpha": [
+        0.0,
+        1.0
+    ],
+    "model": {
+        "n_hidden_layers": {
+            "type": "int",
+            "low": 1,
+            "high": 4
+        },
+        "base_hidden_dim": {
+            "type": "int",
+            "low": 16,
+            "high": 256
+        },
+        "dim_strategy": {
+            "type": "categorical",
+            "choices": [
+                "constant",
+                "increasingx1_5",
+                "decreasingx1_5",
+                "increasingx2",
+                "decreasingx2",
+                "increasingx3",
+                "decreasingx3"
+            ]
+        },
+        "dropout": {
+            "type": "float",
+            "low": 0.0,
+            "high": 0.6
+        }
+    }
+}

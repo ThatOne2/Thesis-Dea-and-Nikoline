@@ -1,0 +1,17 @@
+{
+    "alpha": 0.9560057619361672,
+    "epochs": 180,
+    "lr": 0.02418037209756604,
+    "label_reuse_r": 0,
+    "mask_rate": 0.5885976758581347,
+    "momentum": 0.23707414794424858,
+    "optimizer": "RMSprop",
+    "model": {
+        "base_dim": 12,
+        "dim_strategy": "decreasingx3",
+        "dropout": 0.6392368994071019,
+        "heads": 7,
+        "n_layers": 2,
+        "out_classes": 3
+    }
+}
